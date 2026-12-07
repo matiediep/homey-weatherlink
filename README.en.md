@@ -1,6 +1,6 @@
 # Davis Vantage WeatherLink for Homey
 
-> **Keep using your existing Davis weather station in Homey.** This independent community app provides direct local access through the older generation of **WeatherLink Live gateways**, for example with an existing Vantage Pro2 or Vantage Vue. You can continue using the [official Davis WeatherLink app](https://www.davisinstruments.com/pages/weatherlink-app) and your existing integrations alongside this Homey app. Cloud access uses **WeatherLink Cloud API v2**.
+> **Davis Vantage Pro2 and Vantage Vue in Homey.** Read your station locally through the older **WeatherLink Live gateway** API or through **WeatherLink Cloud API v2**. An independent companion to the official WeatherLink app.
 
 [Nederlandse documentatie](README.md)
 
