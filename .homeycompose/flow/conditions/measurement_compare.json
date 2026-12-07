@@ -1,0 +1,78 @@
+{
+  "title": {
+    "en": "Compare a weather measurement",
+    "nl": "Vergelijk een weermeting",
+    "fr": "Comparer une mesure météo",
+    "de": "Einen Wettermesswert vergleichen",
+    "es": "Comparar una medición meteorológica"
+  },
+  "titleFormatted": {
+    "en": "[[measurement]] is [[comparison]] [[threshold]]",
+    "nl": "[[measurement]] is [[comparison]] [[threshold]]",
+    "fr": "[[measurement]] est [[comparison]] [[threshold]]",
+    "de": "[[measurement]] liegt [[comparison]] [[threshold]]",
+    "es": "[[measurement]] está [[comparison]] [[threshold]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=live|cloud"
+    },
+    {
+      "type": "autocomplete",
+      "name": "measurement",
+      "title": {
+        "en": "Measurement",
+        "nl": "Meting",
+        "fr": "Mesure",
+        "de": "Messwert",
+        "es": "Medición"
+      }
+    },
+    {
+      "type": "dropdown",
+      "name": "comparison",
+      "title": {
+        "en": "Comparison",
+        "nl": "Vergelijking",
+        "fr": "Comparaison",
+        "de": "Vergleich",
+        "es": "Comparación"
+      },
+      "values": [
+        {
+          "id": "above",
+          "label": {
+            "en": "above",
+            "nl": "boven",
+            "fr": "au-dessus de",
+            "de": "über",
+            "es": "por encima de"
+          }
+        },
+        {
+          "id": "below",
+          "label": {
+            "en": "below",
+            "nl": "onder",
+            "fr": "en dessous de",
+            "de": "unter",
+            "es": "por debajo de"
+          }
+        }
+      ]
+    },
+    {
+      "type": "number",
+      "name": "threshold",
+      "title": {
+        "en": "Threshold",
+        "nl": "Grenswaarde",
+        "fr": "Seuil",
+        "de": "Grenzwert",
+        "es": "Umbral"
+      }
+    }
+  ]
+}

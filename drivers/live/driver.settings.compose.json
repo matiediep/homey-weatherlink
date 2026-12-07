@@ -1,0 +1,113 @@
+[
+  {
+    "id": "poll_interval",
+    "type": "dropdown",
+    "label": {
+      "en": "Polling interval",
+      "nl": "Uitleesinterval",
+      "fr": "Intervalle de relevé",
+      "de": "Abfrageintervall",
+      "es": "Intervalo de lectura"
+    },
+    "hint": {
+      "en": "How often Homey reads this gateway.",
+      "nl": "Hoe vaak Homey deze gateway uitleest.",
+      "fr": "Fréquence à laquelle Homey interroge cette passerelle.",
+      "de": "Wie oft Homey dieses Gateway abfragt.",
+      "es": "Frecuencia con la que Homey consulta esta pasarela."
+    },
+    "value": "300",
+    "values": [
+      {
+        "id": "15",
+        "label": {
+          "en": "15 seconds",
+          "nl": "15 seconden",
+          "fr": "15 secondes",
+          "de": "15 Sekunden",
+          "es": "15 segundos"
+        }
+      },
+      {
+        "id": "30",
+        "label": {
+          "en": "30 seconds",
+          "nl": "30 seconden",
+          "fr": "30 secondes",
+          "de": "30 Sekunden",
+          "es": "30 segundos"
+        }
+      },
+      {
+        "id": "60",
+        "label": {
+          "en": "1 min",
+          "nl": "1 min",
+          "fr": "1 min",
+          "de": "1 Min.",
+          "es": "1 min"
+        }
+      },
+      {
+        "id": "120",
+        "label": {
+          "en": "2 min",
+          "nl": "2 min",
+          "fr": "2 min",
+          "de": "2 Min.",
+          "es": "2 min"
+        }
+      },
+      {
+        "id": "300",
+        "label": {
+          "en": "5 min",
+          "nl": "5 min",
+          "fr": "5 min",
+          "de": "5 Min.",
+          "es": "5 min"
+        }
+      },
+      {
+        "id": "600",
+        "label": {
+          "en": "10 min",
+          "nl": "10 min",
+          "fr": "10 min",
+          "de": "10 Min.",
+          "es": "10 min"
+        }
+      },
+      {
+        "id": "900",
+        "label": {
+          "en": "15 min",
+          "nl": "15 min",
+          "fr": "15 min",
+          "de": "15 Min.",
+          "es": "15 min"
+        }
+      },
+      {
+        "id": "1800",
+        "label": {
+          "en": "30 min",
+          "nl": "30 min",
+          "fr": "30 min",
+          "de": "30 Min.",
+          "es": "30 min"
+        }
+      },
+      {
+        "id": "3600",
+        "label": {
+          "en": "60 min",
+          "nl": "60 min",
+          "fr": "60 min",
+          "de": "60 Min.",
+          "es": "60 min"
+        }
+      }
+    ]
+  }
+]

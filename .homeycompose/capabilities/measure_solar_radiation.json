@@ -1,0 +1,21 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Solar radiation",
+    "nl": "Zonnestraling",
+    "fr": "Rayonnement solaire",
+    "de": "Solarstrahlung",
+    "es": "Radiación solar"
+  },
+  "getable": true,
+  "setable": false,
+  "insights": true,
+  "decimals": 2,
+  "units": {
+    "en": "W/m²",
+    "nl": "W/m²",
+    "fr": "W/m²",
+    "de": "W/m²",
+    "es": "W/m²"
+  }
+}

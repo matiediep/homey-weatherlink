@@ -1,0 +1,46 @@
+{
+  "id": "nl.tieleman.weatherlink",
+  "version": "0.2.10",
+  "compatibility": ">=12.2.0",
+  "sdk": 3,
+  "platforms": [
+    "local"
+  ],
+  "name": {
+    "en": "Davis Vantage WeatherLink",
+    "nl": "Davis Vantage WeatherLink",
+    "fr": "Davis Vantage WeatherLink",
+    "de": "Davis Vantage WeatherLink",
+    "es": "Davis Vantage WeatherLink"
+  },
+  "description": {
+    "en": "Read Davis Vantage Pro2 and Vantage Vue via WeatherLink Live or Cloud v2.",
+    "nl": "Lees Davis Vantage Pro2 en Vantage Vue uit via WeatherLink Live of Cloud v2.",
+    "fr": "Relevez les mesures Davis Vantage Pro2 et Vantage Vue via WeatherLink Live ou Cloud v2.",
+    "de": "Lesen Sie Davis Vantage Pro2 und Vantage Vue über WeatherLink Live oder Cloud v2 aus.",
+    "es": "Consulta las mediciones de Davis Vantage Pro2 y Vantage Vue con WeatherLink Live o Cloud v2."
+  },
+  "category": [
+    "climate"
+  ],
+  "permissions": [],
+  "api": {
+    "getStations": {
+      "method": "GET",
+      "path": "/stations"
+    },
+    "getStation": {
+      "method": "GET",
+      "path": "/stations/:id"
+    }
+  },
+  "author": {
+    "name": "Mathijs Tieleman"
+  },
+  "images": {
+    "small": "/assets/images/small.jpg",
+    "large": "/assets/images/large.jpg",
+    "xlarge": "/assets/images/xlarge.jpg"
+  },
+  "brandColor": "#264A66"
+}

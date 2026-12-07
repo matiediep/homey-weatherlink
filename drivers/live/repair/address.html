@@ -1,0 +1,24 @@
+<form id="connection" class="homey-form">
+  <p class="homey-body" data-i18n="pair.liveRepairIntro"></p>
+  <div class="homey-form-group">
+    <label class="homey-form-label" for="address" data-i18n="pair.address"></label>
+    <input class="homey-form-input" id="address" required placeholder="192.168.1.50" autocomplete="off">
+  </div>
+  <button class="homey-button-primary-full" data-i18n="pair.save"></button>
+</form>
+<script>
+  Homey.setTitle(Homey.__('pair.liveTitle'));
+  document.getElementById('connection').addEventListener('submit', async event => {
+    event.preventDefault();
+    const button = event.currentTarget.querySelector('button');
+    button.disabled = true;
+    try {
+      await Homey.emit('checkAddress', document.getElementById('address').value.trim());
+      await Homey.done();
+    } catch (error) {
+      Homey.alert(error.message);
+    } finally {
+      button.disabled = false;
+    }
+  });
+</script>

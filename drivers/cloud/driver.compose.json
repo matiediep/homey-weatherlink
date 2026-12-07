@@ -1,0 +1,49 @@
+{
+  "name": {
+    "en": "Own weather station (cloud)",
+    "nl": "Eigen weerstation (cloud)",
+    "fr": "Station personnelle (cloud)",
+    "de": "Eigene Wetterstation (Cloud)",
+    "es": "Estación propia (nube)"
+  },
+  "class": "sensor",
+  "connectivity": [
+    "cloud"
+  ],
+  "capabilities": [
+    "measure_temperature",
+    "measure_humidity",
+    "measure_pressure",
+    "measure_wind_strength",
+    "measure_wind_angle",
+    "measure_gust_strength",
+    "measure_gust_angle",
+    "measure_rain",
+    "measure_rain_intensity"
+  ],
+  "pair": [
+    {
+      "id": "connect"
+    },
+    {
+      "id": "stations",
+      "navigation": {
+        "prev": "connect"
+      }
+    },
+    {
+      "id": "add_devices",
+      "template": "add_devices"
+    }
+  ],
+  "repair": [
+    {
+      "id": "connect"
+    }
+  ],
+  "images": {
+    "small": "/drivers/cloud/assets/images/small.jpg",
+    "large": "/drivers/cloud/assets/images/large.jpg",
+    "xlarge": "/drivers/cloud/assets/images/xlarge.jpg"
+  }
+}

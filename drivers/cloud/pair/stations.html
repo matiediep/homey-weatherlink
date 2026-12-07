@@ -1,0 +1,71 @@
+<form id="stations" class="homey-form">
+  <p class="homey-body" data-i18n="pair.ownStationInstruction"></p>
+  <p class="homey-body" id="station-status" role="status"></p>
+  <div class="homey-form-group" id="station-list" role="radiogroup"></div>
+  <button class="homey-button-primary-full" id="add-station" disabled data-i18n="pair.addStation"></button>
+</form>
+<style>
+  #add-station:disabled {
+    background: #e4e6eb;
+    color: #575e68;
+    box-shadow: none;
+    cursor: not-allowed;
+  }
+
+  .station-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65em;
+    padding-block: 0.65em;
+  }
+</style>
+<script>
+  Homey.setTitle(Homey.__('pair.ownStationGroup'));
+  const list = document.getElementById('station-list');
+  list.setAttribute('aria-label', Homey.__('pair.ownStationGroup'));
+  const button = document.getElementById('add-station');
+  let selected;
+
+  document.getElementById('stations').addEventListener('submit', async event => {
+    event.preventDefault();
+    if (button.disabled || !selected) return;
+    button.disabled = true;
+    try {
+      const device = await Homey.emit('selectedStation', selected);
+      await Homey.setViewStoreValue('add_devices', 'devices', [device]);
+      await Homey.showView('add_devices');
+    } catch (error) {
+      Homey.alert(error.message);
+    } finally {
+      button.disabled = !selected;
+    }
+  });
+
+  Homey.emit('stationChoices').then(stations => {
+    if (!stations.length) {
+      document.getElementById('station-status').textContent = Homey.__('pair.ownStationEmpty');
+    } else if (stations.every(station => station.paired)) {
+      document.getElementById('station-status').textContent = Homey.__('pair.ownStationsAllAdded');
+    }
+    selected = stations.length === 1 && !stations[0].paired ? stations[0].id : undefined;
+    list.replaceChildren(...stations.map(station => {
+      const row = document.createElement('label');
+      row.className = 'station-option';
+      const radio = document.createElement('input');
+      radio.type = 'radio';
+      radio.name = 'station';
+      radio.checked = stations.length === 1 || selected === station.id;
+      radio.disabled = station.paired;
+      radio.addEventListener('change', () => {
+        selected = station.id;
+        button.disabled = false;
+      });
+      const caption = document.createElement('span');
+      caption.textContent = station.paired
+        ? `${station.name} · ${Homey.__('pair.stationAlreadyAdded')}` : station.name;
+      row.append(radio, caption);
+      return row;
+    }));
+    button.disabled = !selected;
+  }).catch(error => Homey.alert(error.message));
+</script>

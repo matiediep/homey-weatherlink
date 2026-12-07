@@ -1,0 +1,226 @@
+{
+  "actions": [
+    {
+      "id": "set_live_poll_interval",
+      "title": {
+        "en": "Set polling interval",
+        "nl": "Stel het uitleesinterval in",
+        "fr": "Régler l’intervalle de relevé",
+        "de": "Abfrageintervall einstellen",
+        "es": "Establecer el intervalo de lectura"
+      },
+      "hint": {
+        "en": "Saves the regular polling interval for this gateway.",
+        "nl": "Slaat het gewone uitleesinterval voor deze gateway op.",
+        "fr": "Enregistre l’intervalle de relevé normal de cette passerelle.",
+        "de": "Speichert das reguläre Abfrageintervall für dieses Gateway.",
+        "es": "Guarda el intervalo de lectura habitual de esta pasarela."
+      },
+      "titleFormatted": {
+        "en": "Set polling interval to [[seconds]]",
+        "nl": "Stel het uitleesinterval in op [[seconds]]",
+        "fr": "Régler l’intervalle de relevé sur [[seconds]]",
+        "de": "Abfrageintervall auf [[seconds]] einstellen",
+        "es": "Establecer el intervalo de lectura en [[seconds]]"
+      },
+      "args": [
+        {
+          "name": "seconds",
+          "type": "dropdown",
+          "title": {
+            "en": "Polling interval",
+            "nl": "Uitleesinterval",
+            "fr": "Intervalle de relevé",
+            "de": "Abfrageintervall",
+            "es": "Intervalo de lectura"
+          },
+          "values": [
+            {
+              "id": "15",
+              "label": {
+                "en": "15 seconds",
+                "nl": "15 seconden",
+                "fr": "15 secondes",
+                "de": "15 Sekunden",
+                "es": "15 segundos"
+              }
+            },
+            {
+              "id": "30",
+              "label": {
+                "en": "30 seconds",
+                "nl": "30 seconden",
+                "fr": "30 secondes",
+                "de": "30 Sekunden",
+                "es": "30 segundos"
+              }
+            },
+            {
+              "id": "60",
+              "label": {
+                "en": "1 min",
+                "nl": "1 min",
+                "fr": "1 min",
+                "de": "1 Min.",
+                "es": "1 min"
+              }
+            },
+            {
+              "id": "120",
+              "label": {
+                "en": "2 min",
+                "nl": "2 min",
+                "fr": "2 min",
+                "de": "2 Min.",
+                "es": "2 min"
+              }
+            },
+            {
+              "id": "300",
+              "label": {
+                "en": "5 min",
+                "nl": "5 min",
+                "fr": "5 min",
+                "de": "5 Min.",
+                "es": "5 min"
+              }
+            },
+            {
+              "id": "600",
+              "label": {
+                "en": "10 min",
+                "nl": "10 min",
+                "fr": "10 min",
+                "de": "10 Min.",
+                "es": "10 min"
+              }
+            },
+            {
+              "id": "900",
+              "label": {
+                "en": "15 min",
+                "nl": "15 min",
+                "fr": "15 min",
+                "de": "15 Min.",
+                "es": "15 min"
+              }
+            },
+            {
+              "id": "1800",
+              "label": {
+                "en": "30 min",
+                "nl": "30 min",
+                "fr": "30 min",
+                "de": "30 Min.",
+                "es": "30 min"
+              }
+            },
+            {
+              "id": "3600",
+              "label": {
+                "en": "60 min",
+                "nl": "60 min",
+                "fr": "60 min",
+                "de": "60 Min.",
+                "es": "60 min"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "start_live_updates",
+      "title": {
+        "en": "Start live updates",
+        "nl": "Start live-updates",
+        "fr": "Démarrer les mises à jour en direct",
+        "de": "Live-Aktualisierung starten",
+        "es": "Iniciar actualizaciones en directo"
+      },
+      "hint": {
+        "en": "Updates wind and rain every 3 or 5 seconds when readings arrive. Reads the full station about every 10 seconds. The usual interval resumes automatically.",
+        "nl": "Werkt wind en regen om de 3 of 5 seconden bij zodra er metingen binnenkomen. Leest alle metingen ongeveer om de 10 seconden uit. Daarna gaat het gewone interval automatisch weer in.",
+        "fr": "Actualise le vent et la pluie toutes les 3 ou 5 secondes lorsque des mesures arrivent. Relève toutes les mesures environ toutes les 10 secondes. L’intervalle habituel reprend automatiquement.",
+        "de": "Aktualisiert Wind und Regen alle 3 oder 5 Sekunden, sobald Messwerte eingehen. Alle Messwerte werden etwa alle 10 Sekunden abgefragt. Danach gilt automatisch wieder das reguläre Intervall.",
+        "es": "Actualiza el viento y la lluvia cada 3 o 5 segundos cuando llegan mediciones. Lee todas las mediciones aproximadamente cada 10 segundos. El intervalo habitual se reanuda automáticamente."
+      },
+      "titleFormatted": {
+        "en": "Start live updates every [[update_seconds]] for [[minutes]] min",
+        "nl": "Start live-updates om de [[update_seconds]] voor [[minutes]] min",
+        "fr": "Démarrer les mises à jour toutes les [[update_seconds]] pendant [[minutes]] min",
+        "de": "Live-Aktualisierung alle [[update_seconds]] für [[minutes]] Min. starten",
+        "es": "Iniciar actualizaciones cada [[update_seconds]] durante [[minutes]] min"
+      },
+      "args": [
+        {
+          "name": "minutes",
+          "type": "number",
+          "title": {
+            "en": "Minutes",
+            "nl": "Minuten",
+            "fr": "Minutes",
+            "de": "Minuten",
+            "es": "Minutos"
+          },
+          "min": 1,
+          "max": 60,
+          "step": 1,
+          "value": 5
+        },
+        {
+          "name": "update_seconds",
+          "type": "dropdown",
+          "required": false,
+          "value": "3",
+          "title": {
+            "en": "Live update interval",
+            "nl": "Interval voor live-updates",
+            "fr": "Intervalle des mises à jour en direct",
+            "de": "Intervall für Live-Aktualisierungen",
+            "es": "Intervalo de actualización en directo"
+          },
+          "values": [
+            {
+              "id": "3",
+              "label": {
+                "en": "3 seconds",
+                "nl": "3 seconden",
+                "fr": "3 secondes",
+                "de": "3 Sekunden",
+                "es": "3 segundos"
+              }
+            },
+            {
+              "id": "5",
+              "label": {
+                "en": "5 seconds",
+                "nl": "5 seconden",
+                "fr": "5 secondes",
+                "de": "5 Sekunden",
+                "es": "5 segundos"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stop_live_updates",
+      "title": {
+        "en": "Stop live updates",
+        "nl": "Stop live-updates",
+        "fr": "Arrêter les mises à jour en direct",
+        "de": "Live-Aktualisierung beenden",
+        "es": "Detener las actualizaciones en directo"
+      },
+      "hint": {
+        "en": "Resumes the saved polling interval immediately.",
+        "nl": "Schakelt direct terug naar het opgeslagen uitleesinterval.",
+        "fr": "Rétablit immédiatement l’intervalle de relevé enregistré.",
+        "de": "Kehrt sofort zum gespeicherten Abfrageintervall zurück.",
+        "es": "Restablece de inmediato el intervalo de lectura guardado."
+      }
+    }
+  ]
+}

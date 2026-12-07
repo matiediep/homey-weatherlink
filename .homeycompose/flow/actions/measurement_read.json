@@ -1,0 +1,54 @@
+{
+  "title": {
+    "en": "Get the latest weather measurement",
+    "nl": "Haal de laatste weermeting op",
+    "fr": "Récupérer la dernière mesure météo",
+    "de": "Letzten Wettermesswert abrufen",
+    "es": "Obtener la última medición meteorológica"
+  },
+  "titleFormatted": {
+    "en": "Get the latest value of [[measurement]]",
+    "nl": "Haal de laatste waarde van [[measurement]] op",
+    "fr": "Récupérer la dernière valeur de [[measurement]]",
+    "de": "Letzten Wert von [[measurement]] abrufen",
+    "es": "Obtener el último valor de [[measurement]]"
+  },
+  "hint": {
+    "en": "Returns the last value collected at the station's regular polling interval.",
+    "nl": "Geeft de waarde van de laatste geplande uitlezing.",
+    "fr": "Renvoie la valeur du dernier relevé planifié.",
+    "de": "Gibt den Wert der letzten geplanten Abfrage zurück.",
+    "es": "Devuelve el valor de la última lectura programada."
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=live|cloud"
+    },
+    {
+      "type": "autocomplete",
+      "name": "measurement",
+      "title": {
+        "en": "Measurement",
+        "nl": "Meting",
+        "fr": "Mesure",
+        "de": "Messwert",
+        "es": "Medición"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "name": "value",
+      "type": "number",
+      "title": {
+        "en": "Current value",
+        "nl": "Huidige waarde",
+        "fr": "Valeur actuelle",
+        "de": "Aktueller Wert",
+        "es": "Valor actual"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Rain event started",
+    "nl": "Begin van de regenperiode",
+    "fr": "Début de l’épisode pluvieux",
+    "de": "Beginn des Regenereignisses",
+    "es": "Inicio del episodio de lluvia"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 0,
+  "units": {
+    "en": "Unix s",
+    "nl": "Unix s",
+    "fr": "Unix s",
+    "de": "Unix s",
+    "es": "Unix s"
+  }
+}

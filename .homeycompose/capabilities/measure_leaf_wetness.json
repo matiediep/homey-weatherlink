@@ -1,0 +1,14 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Leaf wetness",
+    "nl": "Bladnatheid",
+    "fr": "Humectation foliaire",
+    "de": "Blattnässe",
+    "es": "Humedad foliar"
+  },
+  "getable": true,
+  "setable": false,
+  "insights": true,
+  "decimals": 2
+}

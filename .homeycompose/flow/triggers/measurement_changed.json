@@ -1,0 +1,58 @@
+{
+  "title": {
+    "en": "A weather measurement changed",
+    "nl": "Een weermeting verandert",
+    "fr": "Une mesure météo a changé",
+    "de": "Ein Wettermesswert hat sich geändert",
+    "es": "Ha cambiado una medición meteorológica"
+  },
+  "titleFormatted": {
+    "en": "[[measurement]] changed",
+    "nl": "[[measurement]] verandert",
+    "fr": "[[measurement]] a changé",
+    "de": "[[measurement]] hat sich geändert",
+    "es": "[[measurement]] ha cambiado"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=live|cloud"
+    },
+    {
+      "type": "autocomplete",
+      "name": "measurement",
+      "title": {
+        "en": "Measurement",
+        "nl": "Meting",
+        "fr": "Mesure",
+        "de": "Messwert",
+        "es": "Medición"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "name": "value",
+      "type": "number",
+      "title": {
+        "en": "Current value",
+        "nl": "Huidige waarde",
+        "fr": "Valeur actuelle",
+        "de": "Aktueller Wert",
+        "es": "Valor actual"
+      }
+    },
+    {
+      "name": "previous",
+      "type": "number",
+      "title": {
+        "en": "Previous value",
+        "nl": "Vorige waarde",
+        "fr": "Valeur précédente",
+        "de": "Vorheriger Wert",
+        "es": "Valor anterior"
+      }
+    }
+  ]
+}

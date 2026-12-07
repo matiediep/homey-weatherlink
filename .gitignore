@@ -1,0 +1,25 @@
+# Homey CLI output and local dependencies
+/.homeybuild/
+/app.json
+/dist/
+node_modules/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.yaml
+secrets.yml
+
+# Local review materials and experiments
+/ATHOM-REVIEW.md
+/home-assistant/
+
+# Editor and OS files
+.DS_Store
+.idea/

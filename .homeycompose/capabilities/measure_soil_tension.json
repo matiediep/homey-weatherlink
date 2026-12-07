@@ -1,0 +1,21 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Soil water tension",
+    "nl": "Bodemvochtspanning",
+    "fr": "Tension de l’eau du sol",
+    "de": "Bodenwasserspannung",
+    "es": "Tensión del agua en el suelo"
+  },
+  "getable": true,
+  "setable": false,
+  "insights": true,
+  "decimals": 2,
+  "units": {
+    "en": "cbar",
+    "nl": "cbar",
+    "fr": "cbar",
+    "de": "cbar",
+    "es": "cbar"
+  }
+}

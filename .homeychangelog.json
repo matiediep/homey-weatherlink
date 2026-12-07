@@ -1,0 +1,58 @@
+{
+  "0.2.3": {
+    "en": "First developer build. Connect multiple WeatherLink Live gateways locally or pair your own station via WeatherLink Cloud v2.",
+    "nl": "Eerste ontwikkelaarsversie. Koppel meerdere WeatherLink Live-gateways lokaal of verbind je eigen station via WeatherLink Cloud v2.",
+    "fr": "Première version de développement. Connectez plusieurs passerelles WeatherLink Live en local ou votre station via WeatherLink Cloud v2.",
+    "de": "Erste Entwicklerversion. Verbinden Sie mehrere WeatherLink-Live-Gateways lokal oder koppeln Sie Ihre eigene Station über WeatherLink Cloud v2.",
+    "es": "Primera versión de desarrollo. Conecta varias pasarelas WeatherLink Live en tu red local o vincula tu propia estación con WeatherLink Cloud v2."
+  },
+  "0.2.4": {
+    "en": "Added weather measurement Flow cards for local and cloud stations, and adjustable polling for WeatherLink Live.",
+    "nl": "Nieuwe Flow-kaarten voor lokale en cloudmetingen en een instelbaar uitleesinterval voor WeatherLink Live.",
+    "fr": "Nouvelles cartes Flow pour les mesures locales et cloud, et intervalle de relevé réglable pour WeatherLink Live.",
+    "de": "Neue Flow-Karten für lokale und Cloud-Messwerte sowie ein einstellbares Abfrageintervall für WeatherLink Live.",
+    "es": "Nuevas tarjetas Flow para mediciones locales y en la nube, e intervalo de lectura configurable para WeatherLink Live."
+  },
+  "0.2.5": {
+    "en": "Added Flow actions for changing the local polling interval and using temporary live wind and rain updates.",
+    "nl": "Nieuwe Flow-acties om het lokale uitleesinterval te wijzigen en tijdelijk live wind- en regenmetingen te ontvangen.",
+    "fr": "Nouvelles actions Flow pour modifier l’intervalle de relevé local et recevoir temporairement les mesures de vent et de pluie en direct.",
+    "de": "Neue Flow-Aktionen zum Ändern des lokalen Abfrageintervalls und für vorübergehende Live-Messwerte zu Wind und Regen.",
+    "es": "Nuevas acciones Flow para cambiar el intervalo de lectura local y recibir temporalmente mediciones de viento y lluvia en directo."
+  },
+  "0.2.6": {
+    "en": "Choose 3-second or 5-second wind and rain updates in temporary live mode.",
+    "nl": "Kies in de tijdelijke live-modus wind- en regenupdates om de 3 of 5 seconden.",
+    "fr": "Choisissez des mises à jour du vent et de la pluie toutes les 3 ou 5 secondes en mode direct temporaire.",
+    "de": "Wählen Sie im temporären Live-Modus Wind- und Regenupdates alle 3 oder 5 Sekunden.",
+    "es": "Elige actualizaciones de viento y lluvia cada 3 o 5 segundos en el modo temporal en directo."
+  },
+  "0.2.7": {
+    "en": "Cloud pairing keeps WeatherLink credentials in Homey and preserves existing stations.",
+    "nl": "De cloudkoppeling houdt WeatherLink-sleutels binnen Homey en behoudt bestaande stations.",
+    "fr": "L’association cloud conserve les identifiants WeatherLink dans Homey et préserve les stations existantes.",
+    "de": "Die Cloud-Kopplung hält WeatherLink-Zugangsdaten in Homey und erhält bestehende Stationen.",
+    "es": "La vinculación en la nube conserva las credenciales de WeatherLink en Homey y mantiene las estaciones existentes."
+  },
+  "0.2.8": {
+    "en": "A distinct weather station icon makes the local WeatherLink Live device easier to identify.",
+    "nl": "Een eigen weerstationpictogram maakt het lokale WeatherLink Live-apparaat herkenbaar.",
+    "fr": "Une icône de station météo permet de reconnaître l’appareil WeatherLink Live local.",
+    "de": "Ein eigenes Wetterstationssymbol macht das lokale WeatherLink-Live-Gerät leichter erkennbar.",
+    "es": "Un icono de estación meteorológica distingue el dispositivo WeatherLink Live local."
+  },
+  "0.2.9": {
+    "en": "Updated the store artwork and clarified the independent community app status.",
+    "nl": "Winkelbeelden bijgewerkt en duidelijker aangegeven dat het om een onafhankelijke community-app gaat.",
+    "fr": "Illustrations de la boutique mises à jour et statut d’application communautaire indépendante clarifié.",
+    "de": "Store-Bilder aktualisiert und den Status als unabhängige Community-App klargestellt.",
+    "es": "Se actualizaron las imágenes de la tienda y se aclaró que es una aplicación comunitaria independiente."
+  },
+  "0.2.10": {
+    "en": "New local gateways are read every five minutes by default. Removed the demo option from cloud pairing and repair.",
+    "nl": "Nieuwe lokale gateways worden standaard elke vijf minuten uitgelezen. Demo-optie verwijderd bij koppelen en herstellen via de cloud.",
+    "fr": "Les nouvelles passerelles locales sont interrogées toutes les cinq minutes par défaut. L’option de démonstration a été retirée de l’association et de la réparation dans le cloud.",
+    "de": "Neue lokale Gateways werden standardmäßig alle fünf Minuten abgefragt. Die Demo-Option wurde beim Koppeln und Reparieren über die Cloud entfernt.",
+    "es": "Las nuevas pasarelas locales se consultan cada cinco minutos de forma predeterminada. Se eliminó la opción de demostración al vincular y reparar mediante la nube."
+  }
+}

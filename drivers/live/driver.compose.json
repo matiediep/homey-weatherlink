@@ -1,0 +1,53 @@
+{
+  "name": {
+    "en": "WeatherLink Live (local)",
+    "nl": "WeatherLink Live (lokaal)",
+    "fr": "WeatherLink Live (local)",
+    "de": "WeatherLink Live (lokal)",
+    "es": "WeatherLink Live (local)"
+  },
+  "class": "sensor",
+  "connectivity": [
+    "lan"
+  ],
+  "capabilities": [
+    "measure_temperature",
+    "measure_humidity",
+    "measure_pressure",
+    "measure_wind_strength",
+    "measure_wind_angle",
+    "measure_gust_strength",
+    "measure_gust_angle",
+    "measure_rain",
+    "measure_rain_intensity"
+  ],
+  "pair": [
+    {
+      "id": "address"
+    },
+    {
+      "id": "list_devices",
+      "template": "list_devices",
+      "navigation": {
+        "next": "add_devices"
+      },
+      "options": {
+        "singular": false
+      }
+    },
+    {
+      "id": "add_devices",
+      "template": "add_devices"
+    }
+  ],
+  "repair": [
+    {
+      "id": "address"
+    }
+  ],
+  "images": {
+    "small": "/drivers/live/assets/images/small.jpg",
+    "large": "/drivers/live/assets/images/large.jpg",
+    "xlarge": "/drivers/live/assets/images/xlarge.jpg"
+  }
+}

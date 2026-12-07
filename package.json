@@ -1,0 +1,8 @@
+{
+  "name": "nl.tieleman.weatherlink",
+  "version": "0.2.10",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}

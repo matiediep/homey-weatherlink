@@ -1,0 +1,11 @@
+home-assistant/
+ATHOM-REVIEW.md
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.github/
+.githooks/
+.gitleaks.toml
+Docs/ontwerp/
+test/
+dist/

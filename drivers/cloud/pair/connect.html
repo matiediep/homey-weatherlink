@@ -1,0 +1,47 @@
+<form id="connection" class="homey-form">
+  <p class="homey-body">
+    <a id="weatherlink-account" href="https://www.weatherlink.com/account" target="_blank" rel="noopener noreferrer" data-i18n="pair.cloudAccount"></a>
+  </p>
+  <ol class="homey-body" style="padding-inline-start: 1.4em; margin-block: 0 1em;">
+    <li>
+      <span data-i18n="pair.cloudSignIn"></span><br>
+      <strong data-i18n="pair.cloudAccountPath"></strong><br>
+      <span data-i18n="pair.cloudFindKey"></span>
+    </li>
+    <li data-i18n="pair.cloudPasteKey"></li>
+  </ol>
+  <div class="homey-form-group">
+    <label class="homey-form-label" for="key" data-i18n="pair.apiKey"></label>
+    <input class="homey-form-input" id="key" required autocomplete="off" autocapitalize="off" spellcheck="false">
+  </div>
+  <div class="homey-form-group">
+    <label class="homey-form-label" for="secret" data-i18n="pair.apiSecret"></label>
+    <input class="homey-form-input" id="secret" type="password" required autocomplete="off">
+  </div>
+  <button class="homey-button-primary-full" data-i18n="pair.cloudContinue"></button>
+</form>
+<script>
+  Homey.setTitle(Homey.__('pair.cloudTitle'));
+  document.getElementById('weatherlink-account').addEventListener('click', event => {
+    event.preventDefault();
+    Homey.popup(event.currentTarget.href);
+  });
+  document.getElementById('connection').addEventListener('submit', async event => {
+    event.preventDefault();
+    const button = event.currentTarget.querySelector('button');
+    button.disabled = true;
+    try {
+      await Homey.emit('checkCredentials', {
+        key: document.getElementById('key').value,
+        secret: document.getElementById('secret').value,
+      });
+      document.getElementById('key').value = '';
+      document.getElementById('secret').value = '';
+      await Homey.showView('stations');
+    } catch (error) {
+      Homey.alert(error.message);
+    } finally {
+      button.disabled = false;
+    }
+  });
+</script>

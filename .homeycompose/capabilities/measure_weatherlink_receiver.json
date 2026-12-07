@@ -1,0 +1,13 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Radio reception state",
+    "nl": "Status radio-ontvangst",
+    "fr": "État de la réception radio",
+    "de": "Funkempfangsstatus",
+    "es": "Estado de recepción de radio"
+  },
+  "getable": true,
+  "setable": false,
+  "decimals": 0
+}

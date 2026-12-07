@@ -1,0 +1,102 @@
+{
+  "title": {
+    "en": "A weather measurement crosses a threshold",
+    "nl": "Een weermeting passeert een grenswaarde",
+    "fr": "Une mesure météo franchit un seuil",
+    "de": "Ein Wettermesswert passiert einen Grenzwert",
+    "es": "Una medición meteorológica cruza un umbral"
+  },
+  "titleFormatted": {
+    "en": "[[measurement]] goes [[comparison]] [[threshold]]",
+    "nl": "[[measurement]] komt [[comparison]] [[threshold]]",
+    "fr": "[[measurement]] passe [[comparison]] [[threshold]]",
+    "de": "[[measurement]] wechselt auf einen Wert [[comparison]] [[threshold]]",
+    "es": "[[measurement]] pasa [[comparison]] [[threshold]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=live|cloud"
+    },
+    {
+      "type": "autocomplete",
+      "name": "measurement",
+      "title": {
+        "en": "Measurement",
+        "nl": "Meting",
+        "fr": "Mesure",
+        "de": "Messwert",
+        "es": "Medición"
+      }
+    },
+    {
+      "type": "dropdown",
+      "name": "comparison",
+      "title": {
+        "en": "Comparison",
+        "nl": "Vergelijking",
+        "fr": "Comparaison",
+        "de": "Vergleich",
+        "es": "Comparación"
+      },
+      "values": [
+        {
+          "id": "above",
+          "label": {
+            "en": "above",
+            "nl": "boven",
+            "fr": "au-dessus de",
+            "de": "über",
+            "es": "por encima de"
+          }
+        },
+        {
+          "id": "below",
+          "label": {
+            "en": "below",
+            "nl": "onder",
+            "fr": "en dessous de",
+            "de": "unter",
+            "es": "por debajo de"
+          }
+        }
+      ]
+    },
+    {
+      "type": "number",
+      "name": "threshold",
+      "title": {
+        "en": "Threshold",
+        "nl": "Grenswaarde",
+        "fr": "Seuil",
+        "de": "Grenzwert",
+        "es": "Umbral"
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "name": "value",
+      "type": "number",
+      "title": {
+        "en": "Current value",
+        "nl": "Huidige waarde",
+        "fr": "Valeur actuelle",
+        "de": "Aktueller Wert",
+        "es": "Valor actual"
+      }
+    },
+    {
+      "name": "previous",
+      "type": "number",
+      "title": {
+        "en": "Previous value",
+        "nl": "Vorige waarde",
+        "fr": "Valeur précédente",
+        "de": "Vorheriger Wert",
+        "es": "Valor anterior"
+      }
+    }
+  ]
+}
