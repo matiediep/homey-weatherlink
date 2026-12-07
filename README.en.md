@@ -1,10 +1,12 @@
 # Davis Vantage WeatherLink for Homey
 
+> **Keep using your existing Davis weather station in Homey.** This independent community app provides direct local access through the older generation of **WeatherLink Live gateways**, for example with an existing Vantage Pro2 or Vantage Vue. You can continue using the [official Davis WeatherLink app](https://www.davisinstruments.com/pages/weatherlink-app) and your existing integrations alongside this Homey app. Cloud access uses **WeatherLink Cloud API v2**.
+
 [Nederlandse documentatie](README.md)
 
-An independent Homey community app for Davis Instruments weather stations such as the Vantage Pro2 and Vantage Vue. Requires **Homey Pro with firmware 12.2.0 or later**.
-
 ## Installation
+
+Requires **Homey Pro with firmware 12.2.0 or later**.
 
 Use the [Homey App Store listing](https://homey.app/a/nl.tieleman.weatherlink/) when the public store version is available. To install a prebuilt package with the [Homey CLI](https://apps.developer.homey.app/the-basics/getting-started), download the `-homey.zip` from [GitHub Releases](https://github.com/matiediep/homey-weatherlink/releases), extract it and run these commands from the directory containing `app.json`:
 
