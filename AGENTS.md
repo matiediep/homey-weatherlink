@@ -6,6 +6,8 @@ Volg bij een bugmelding, onverwacht gedrag of een vraag naar de oorzaak het [sta
 
 Bepaal vóór implementatie voor welke gevallen de oplossing geldt. Volg de afspraak over [één oplossing voor vergelijkbare gevallen](ontwerprichtlijnen/AI-werkinstructies.md#eén-oplossing-voor-vergelijkbare-gevallen).
 
+Laat tijdens tests alle instellingen van het hostbesturingssysteem ongemoeid. Gebruik de Windows-VM van Mathijs in Parallels uitsluitend voor de [controle van definitieve Windows-releasepakketten](ontwerprichtlijnen/README-teststrategie.md#windows-releasecontrole-in-parallels).
+
 Open vóór ontwerp, implementatie of review de toepasselijke richtlijnen. Gebruik het lokale applicatieprofiel. Als een relevant profiel ontbreekt, volg de vaste vragen in de richtlijnen en stem de open punten af.
 
 - [Codeontwerp](ontwerprichtlijnen/README-codeontwerp.md) voor wijzigingen aan code, ontwerpkeuzes en de optimalisatiecheck na implementatie.

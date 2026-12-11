@@ -69,6 +69,12 @@ Markeer een test die onder vergelijkbare omstandigheden op dezelfde versie afwis
 
 Richt voor een live test geen aparte tijdelijke omgeving, nieuwe infrastructuur of extra instantie in. Als de bestaande lokale route een vereiste test niet ondersteunt of niet beschikbaar is, meld welk bewijs ontbreekt en waarom. Volg voor veranderingen aan gegevens de [toestemmingsregels voor databasewerk](README-databaseontwerp.md#gegevens-wijzigen-via-de-applicatie).
 
+### Windows-releasecontrole in Parallels
+
+Gebruik de Windows-VM van Mathijs in Parallels uitsluitend bij een release om de definitieve Windows-pakketten te controleren. Rond de installatie met het release-installatieprogramma af en start de geïnstalleerde applicatie. Start een meegeleverde portable executable afzonderlijk. Houd de controle bij installatie en basisstart. Gebruik de VM nooit voor reguliere ontwikkeling, feature- of bugfixtests, tussentijdse builds of andere algemene testwerkzaamheden.
+
+Laat bij elke test alle instellingen van het hostbesturingssysteem ongemoeid. Dit geldt ook voor wijzigingen via Parallels of vanuit Windows, zoals de standaardbrowser, standaardapps en bestand- en linkkoppelingen op macOS. Gebruik alleen een bestaande testmogelijkheid die deze instellingen ongemoeid laat. Als de VM of een hulpmiddel toch een hostinstelling wijzigt of als de controle een hostwijziging zou vereisen, stop de controle en meld wat er is gebeurd of wat er nodig zou zijn.
+
 ## Azure-upgradetest vóór productie
 
 Voor een applicatie die op Azure draait, doorloopt Codex deze volgorde zodra de applicatie live of in bedrijf is.

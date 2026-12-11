@@ -1,6 +1,6 @@
 # Software-ontwerprichtlijnen
 
-Projectkopie van de [centrale software-ontwerprichtlijnen](https://github.com/matiediep/software-ontwerprichtlijnen), broncommit `a4e43df77199350a08d35a5c030ff72c22cdce2e`.
+Projectkopie van de [centrale software-ontwerprichtlijnen](https://github.com/matiediep/software-ontwerprichtlijnen), broncommit `0aa25a7cab098d746803897e19fe508c7c80d182`.
 
 Dit is de centrale plek om de gedeelde ontwerpafspraken bij te houden.
 
@@ -14,7 +14,7 @@ Dit is de centrale plek om de gedeelde ontwerpafspraken bij te houden.
 
 - [Integratieontwerp](README-integratieontwerp.md) behandelt contracten, transportkeuze, toegangsgrenzen, herstel en verificatie van koppelingen.
 
-- [Teststrategie](README-teststrategie.md) beschrijft welke automatische tests en welk bewijs bij een wijziging passen.
+- [Teststrategie](README-teststrategie.md) beschrijft welke automatische tests en welk bewijs bij een wijziging passen, inclusief de [grenzen voor hostinstellingen en testen in Parallels](README-teststrategie.md#windows-releasecontrole-in-parallels).
 
 De [AI-werkinstructies](AI-werkinstructies.md) leggen vast hoe je het doel verduidelijkt, de wijziging begrenst en het resultaat controleert. Volg vóór verzending de [afspraak over heldere antwoorden](AI-werkinstructies.md#heldere-antwoorden).
 
