@@ -29,6 +29,10 @@ Toets bij een [gedeelde oplossing](AI-werkinstructies.md#eén-oplossing-voor-ver
 
 Een worker laat taken met een ongeldige PDF in behandeling staan. De afgesproken uitkomst is een zichtbare eindstatus met een melding dat de invoer geen geldige PDF is. De regressietest biedt ongeldige invoer aan via de gebruikelijke taakroute. Op de oude versie faalt de controle op de eindstatus doordat de taak in behandeling blijft. Op de aangepaste versie slaagt die controle. De test verifieert ook dat ongeldige invoer niet naar de externe OCR-dienst gaat. Een unit-test kan daarnaast de herkenningsregel toetsen als die zelfstandig wordt gebruikt. Als de wijziging ook het hervatten van taken raakt, voeg je een gerichte hersteltest toe die de relevante onderbreking simuleert. De gewone route met geldige invoer blijft onderdeel van de controle.
 
+### Test concurrentie en herstel
+
+Gebruik voor een wijziging in gelijktijdigheid een test met afzonderlijke verbindingen of workers op het gebruikte databaseplatform. Laat twee pogingen dezelfde gegevens raken en controleer ook of onafhankelijk werk kan doorgaan. Toets de afgesproken wachttijd, een afgebroken poging, tijdig vrijgeven van de transactie en de uiteindelijke uitkomst zonder dubbele verwerking. Bij achtergrondwerk toets je ook het opnieuw oppakken van de taak en de zichtbare uitkomst als het herhaalbudget op is. Zie de [databaseafspraken over blokkering en herstel](README-databaseontwerp.md#sql-blokkering-voorkomen-en-herstellen).
+
 ## Test zoveel mogelijk met echte gegevens
 
 Gebruik voor lokale live tests en de Azure-upgradetest zoveel mogelijk echte, toepasselijke bestanden, records of berichten uit de bestaande testvoorraad of uit een voor de testomgeving goedgekeurde kopie. Neem de eigenschappen mee die het gedrag bepalen, zoals bestandsvarianten, ouder gegevensformaat, relaties tussen records en volume als dat relevant is. Test een OCR-wijziging bijvoorbeeld met echte documenten van de geraakte typen en een migratie met bestaande records uit de geraakte versie.
