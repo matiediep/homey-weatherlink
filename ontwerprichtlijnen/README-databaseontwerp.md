@@ -117,6 +117,8 @@ Gebruik deze check voor het SQL-, cache- en opslagdeel van de [ontwerpcheck voor
 - **Plan onderbreking en herstel.** Leg bij risicovolle migraties vast wat er gebeurt als een stap halverwege stopt. Maak grote conversies waar nodig hervatbaar in batches, met herkenbare voortgang en stappen die veilig opnieuw kunnen worden uitgevoerd. Bepaal vooraf hoe je na een mislukte stap hervat, vooruit herstelt of zo nodig terugkeert naar een herstelpunt.
 - **Verifieer de volledige releaseovergang.** Test de migratie vanuit elke ondersteunde beginsituatie met representatieve bestaande gegevens. Controleer na afloop of alle bedoelde records zijn verwerkt en of relaties en gegevensregels kloppen. Kies controles die ontbrekende, dubbele of verkeerd gekoppelde records zichtbaar maken.
 
+- **Neem databankrechten mee in de migratie.** Leg vast welke applicatie-identiteit welke tabel, view of procedure gebruikt en welke bewerking daarop nodig is. Neem wijzigingen in rollen en toekenningen op in de juiste volgorde ten opzichte van schemawijzigingen en applicatiestart. Controleer de effectieve rechten met de identiteit van de draaiende applicatie of worker. Zie [rechten en afhankelijkheden bij installatie en migratie](README-codeontwerp.md#rechten-en-afhankelijkheden-bij-installatie-en-migratie).
+
 ### Contentcontrole bij de releaseovergang
 
 Gebruik deze check als de [contentcontrole vóór release](README-codeontwerp.md#verplichte-contentcontrole-vóór-elke-release) laat zien dat een databasepad geraakt wordt. Neem de relevante databasetoestand en toegepaste migraties in de doelomgeving als vertrekpunt. Toets of de geplande stappen passen bij de oude gegevens en bij wat de nieuwe versie verwacht.

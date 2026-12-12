@@ -4,6 +4,8 @@ Gebruik deze richtlijn wanneer modules, applicaties, apparaten of externe partij
 
 Gebruik samen met [codeontwerp](README-codeontwerp.md#ontwerpcheck-voor-prestaties-en-herstel), [databaseontwerp](README-databaseontwerp.md#databasecheck-voor-efficiënt-lezen-en-herstelpunten) en [beveiliging](README-beveiliging.md#verplicht-beveiligingsprofiel-per-applicatie). Leg langdurige of ingrijpende keuzes vast volgens de [afspraken over ontwerpbesluiten](README-documenteren.md#ontwerpbesluiten-vastleggen).
 
+Bij vervanging van een koppeling of procesroute omvat de [volledige overname](AI-werkinstructies.md#vervang-een-functie-volledig) alle betrokken aanroepers, berichtenstromen, bevestigingen en herstelroutes. Leg vast hoe lopende berichten worden afgehandeld en controleer na omschakeling dat de oude route uitstaat.
+
 ## Verplichte ontwerpcheck voor AI
 
 Vergelijk aanroepers en overdrachten die hetzelfde contract volgen. Pas [één oplossing voor vergelijkbare gevallen](AI-werkinstructies.md#eén-oplossing-voor-vergelijkbare-gevallen) toe op gelijkwaardige gevallen en leg eventuele verschillen in het contract of herstelpad vast.

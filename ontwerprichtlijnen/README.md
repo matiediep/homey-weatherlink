@@ -1,6 +1,6 @@
 # Software-ontwerprichtlijnen
 
-Projectkopie van de [centrale software-ontwerprichtlijnen](https://github.com/matiediep/software-ontwerprichtlijnen), broncommit `d8b9d1259d290259bae6f3f5c8d64956e4c3de23`.
+Projectkopie van de [centrale software-ontwerprichtlijnen](https://github.com/matiediep/software-ontwerprichtlijnen), broncommit `86333a208f60812d0f86cf2964e789421effa7b9`.
 
 Dit is de centrale plek om de gedeelde ontwerpafspraken bij te houden.
 
@@ -22,6 +22,8 @@ Gebruik het [stappenplan voor diagnose en herstel](AI-werkinstructies.md#van-bug
 
 Bepaal vóór implementatie de reikwijdte en pas [één oplossing toe voor vergelijkbare gevallen](AI-werkinstructies.md#eén-oplossing-voor-vergelijkbare-gevallen).
 
+Een [vervanging is pas klaar](AI-werkinstructies.md#vervang-een-functie-volledig) als alle afgesproken ingangen en herstelpaden zijn overgenomen en de oude route uitstaat.
+
 ## Gebruiken in een project
 
 Plaats het overzicht, de AI-werkinstructies en de zeven onderwerp-README’s samen in `ontwerprichtlijnen/` direct onder de projectroot. Verwijs vanuit het lokale `AGENTS.md` naar `ontwerprichtlijnen/README.md` en leg in dat overzicht de herkomst en gebruikte bronversie vast. Leg projectspecifieke keuzes en applicatieprofielen vast in de lokale README van het betreffende onderdeel.
@@ -31,6 +33,8 @@ Gebruik [AGENTS.md](../AGENTS.md) als uitgangspunt voor AI-instructies. In deze 
 Stel je in een projectchat een vraag die buiten het project valt, dan vraagt de assistent eerst waar je die wilt oppakken. Zie de [afspraak over vragen buiten het project](AI-werkinstructies.md#vragen-buiten-het-project).
 
 ## Onderhouden
+
+Neem [rechten en afhankelijkheden op in het installatie- of migratieplan](README-codeontwerp.md#rechten-en-afhankelijkheden-bij-installatie-en-migratie) en verifieer ze in de doelomgeving.
 
 Werk gedeelde richtlijnen hier bij. Controleer bij een wijziging ook eventuele verwijzingen tussen de ontwerpdocumenten en werkinstructies en geef bij overname in een project aan welke versie is gebruikt.
 

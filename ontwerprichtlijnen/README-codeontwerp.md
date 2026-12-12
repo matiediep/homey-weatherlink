@@ -107,6 +107,8 @@ Codex doorloopt deze stappen bij een wijziging. Stem de diepgang af op het berei
 
 Bij een wijziging aan OCR kan dit betekenen dat je de aanvraag volgt tot en met de wachtrij, de worker, de statusmelding en het openen van het resultaat. Raakt de wijziging ook handmatig opnieuw proberen, controleer dan die ingang en de afhandeling van een taak die al in de wachtrij stond.
 
+Bij een [volledige vervanging](AI-werkinstructies.md#vervang-een-functie-volledig) horen de overname van alle ingangen en herstelpaden, de afhandeling van lopend werk en het uitschakelen van de oude route bij de wijziging. Controleer na de omschakeling wat daadwerkelijk draait.
+
 ## Optimalisatiecheck na implementatie
 
 Loop na de eerste werkende implementatie en vóór de eindverificatie de gewijzigde route nog een keer door. Deze stap geldt ook voor nieuwe features. Gebruik het applicatieprofiel om te bepalen of vooral wachttijd, geheugengebruik, CPU, netwerk of databasebelasting telt. Toets ook de afgesproken [keuzes voor prestaties en herstel](#ontwerpcheck-voor-prestaties-en-herstel) als het gegevenspad die raakt. Stem de diepgang af op het bereik en de belasting van de wijziging.
@@ -153,6 +155,16 @@ Vergelijk bij de eerste verwerking twee routes. Als de huidige worker de bytes n
 - **Verifieer de overgang als geheel.** Test de upgrade vanuit elke ondersteunde beginsituatie naar de uiteindelijke release, met representatieve bestaande gegevens, berichten en aanroepers. Test bij overlappende versies ook het afgesproken gebruik tijdens de uitrol. Leg vast wanneer een tijdelijke adapter of terugval mag worden verwijderd.
 
 Als een queuebericht tijdens de ontwikkeling meerdere vormen heeft gehad, ondersteunt de release de berichtversies die nog daadwerkelijk kunnen binnenkomen. De benodigde omzetting gebeurt bij het inlezen van het bericht. Daarna werkt de verwerking met het definitieve formaat. Voor schemawijzigingen gelden ook de [afspraken over databasemigraties](README-databaseontwerp.md#migraties-en-bestaande-gegevens).
+
+### Rechten en afhankelijkheden bij installatie en migratie
+
+Leg bij ontwikkeling en tijdens Test vast welke rechten, runtimes, libraries en overige installatievoorwaarden de release toevoegt of wijzigt. Neem iedere vereiste wijziging op in het versiebeheerde installatie- of migratieplan, ook bij een release zonder schemawijziging. Werk een ontbrekende voorwaarde die je in Test ontdekt direct bij in hetzelfde plan.
+
+- **Rechten.** Leg per applicatie, worker of taak de uitvoeringsidentiteit of rol vast, welke bron of databaseobjecten ze gebruikt en welke handelingen daarvoor zijn toegestaan. Leg per omgeving vast aan welke identiteit en bron de toekenning wordt gekoppeld. Gebruik de minimaal benodigde rechten en leg zo nodig ook intrekking van tijdelijke rechten vast.
+- **Afhankelijkheden.** Leg vast welke versie en welk platform nodig zijn, waar het pakket vandaan komt en of het wordt meegeleverd of geïnstalleerd. Beschrijf hoe je controleert welke versie de applicatie daadwerkelijk laadt.
+- **Uitvoering.** Leg de stappen, volgorde en controles vóór start vast. Neem de toekenning van rechten en installatie van afhankelijkheden op als uitvoerbare stappen in de bestaande migratie- of uitrolprocedure. Volg voor uitvoering de projectafspraken en de [toestemmingsregels voor migraties](README-databaseontwerp.md#gegevens-wijzigen-via-de-applicatie).
+
+Test de stappen met het releasepakket en de werkelijke uitvoeringsidentiteit in Test. Neem de daar bevestigde stappen mee naar productie met de bijbehorende instellingen en identiteiten van productie. Controleer vóór ingebruikname of de benodigde rechten en afhankelijkheden in de doelomgeving aanwezig zijn en verifieer daarna de geraakte applicatieroute. Een ontbrekende vereiste of onduidelijke migratiestap houdt ingebruikname tegen.
 
 ### Verplichte contentcontrole vóór elke release
 

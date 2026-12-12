@@ -71,7 +71,9 @@ Markeer een test die onder vergelijkbare omstandigheden op dezelfde versie afwis
 
 **Codex voert live tests uit in de bestaande lokale ontwikkelomgeving van het project, zoals die is ingericht.** Gebruik de normale ingang van de applicatie en de ontwikkelservices, testaccounts en hulpmiddelen die daar al beschikbaar zijn. Gebruik voor gedrag op hardware het bestaande testapparaat uit het projectprofiel als de opdracht die handeling toestaat.
 
-Richt voor een live test geen aparte tijdelijke omgeving, nieuwe infrastructuur of extra instantie in. Als de bestaande lokale route een vereiste test niet ondersteunt of niet beschikbaar is, meld welk bewijs ontbreekt en waarom. Volg voor veranderingen aan gegevens de [toestemmingsregels voor databasewerk](README-databaseontwerp.md#gegevens-wijzigen-via-de-applicatie).
+Gebruik voor lokale tests tegen Development de bestaande services en database rechtstreeks. Maak voor zo’n test geen back-up, dump, snapshot of tijdelijke kopie van de ontwikkelgegevens. Richt voor de test ook geen aparte testomgeving, infrastructuur, database of SQL-instantie in.
+
+Als de test mislukt, stel dan de oorzaak vast, herstel wat binnen de opdracht valt en herhaal de test in dezelfde standaardomgeving. Meld welke verificatie openstaat als Development de test niet ondersteunt of niet bereikbaar is. Volg voor veranderingen aan gegevens de [toestemmingsregels voor databasewerk](README-databaseontwerp.md#gegevens-wijzigen-via-de-applicatie).
 
 ### Windows-releasecontrole in Parallels
 
@@ -89,6 +91,8 @@ Voor een applicatie die op Azure draait, doorloopt Codex deze volgorde zodra de 
 
 Zolang de applicatie **nog niet live én nog niet in bedrijf** is, mag de Azure-tussenstap worden overgeslagen. Leg dit bij de wijziging of release vast. De lokale controles en de projectafspraken over toestemming blijven gelden.
 
+Gebruik in Test en productie hetzelfde [installatie- of migratieplan](README-codeontwerp.md#rechten-en-afhankelijkheden-bij-installatie-en-migratie) voor de vereiste rechten en afhankelijkheden. Als de test pas slaagt na een extra toekenning, pakketinstallatie of andere handmatige stap, voeg die stap toe aan het plan en verifieer haar vanuit de relevante beginsituatie. Leg per omgeving vast welke identiteit en pakketversie daadwerkelijk zijn gebruikt.
+
 ## Controle na een upgrade
 
 Spreek vóór een risicovolle upgrade af welke kritieke route en operationele signalen je controleert, wat je verwacht te zien, en bij welke uitkomst de uitrol stopt. Leg bij een ingrijpende migratie vooraf vast welk uitvoerbaar herstelpad beschikbaar is volgens de [databaseafspraken over migraties](README-databaseontwerp.md#migraties-en-bestaande-gegevens).
@@ -98,6 +102,8 @@ Spreek vóór een risicovolle upgrade af welke kritieke route en operationele si
 - **Bij een afwijking.** Leg de werkelijke uitkomst en de betrokken versie vast. Stop verdere uitrol bij een afgesproken stopcriterium en leg het herstel voor volgens de uitrolprocedure en geldende toestemmingsafspraken.
 
 ## Bewijs bij oplevering
+
+Toon bij een [volledige vervanging](AI-werkinstructies.md#vervang-een-functie-volledig) via representatieve normale ingangen aan dat de nieuwe route de verwachte uitkomst levert. Toets ook foutafhandeling, hervatting en overname van lopend werk waar die van toepassing zijn. Leg per omgeving vast welke route werkelijk draait en bevestig dat de oude route uitstaat voordat je die vervanging als afgerond meldt.
 
 Leg bij de wijziging kort vast wat is getoetst, met welk commando of welke run, op welke versie en in welke omgeving. Noem de uitkomst en eventuele open verificatie. Gebruik bijvoorbeeld:
 
