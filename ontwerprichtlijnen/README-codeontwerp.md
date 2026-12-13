@@ -175,6 +175,14 @@ Codex beoordeelt bij iedere release welke bestaande inhoud, instellingen, ontwer
 3. **Verifieer bereikbaarheid met de releasekandidaat.** Controleer via de normale ingangen met representatieve bestaande of gemigreerde content dat bevoegde gebruikers en processen deze nog kunnen vinden, openen en waar van toepassing verder verwerken. Leg de toegepaste controle en het resultaat vast.
 4. **Blokkeer de release bij een gat.** Rapporteer concreet welke geraakte inhoud ontbreekt, onbereikbaar is, in een achtergelaten structuur blijft staan of waarvoor vereiste verificatie ontbreekt. Rond de bevinding of verificatie af voordat de release verdergaat. Een beoogde wijziging in toegankelijkheid of bewaring moet overeenkomen met het expliciet goedgekeurde releasegedrag.
 
+### Ruim oude lokale release-images op
+
+Controleer bij iedere release de lokale imagecache van het project zodra de release is aangemaakt en de bijbehorende broncommit op GitHub is bevestigd. Voor projecten die release-images lokaal cachen, hoort de opruiming bij het afronden van de release.
+
+1. Bepaal per image welke versie bij de nieuwste release hoort. Controleer met tags en image-ID's of het om een oudere versie gaat, ook als die geen tag meer heeft.
+2. Verwijder gericht de oudere, herbouwbare release-images van dit project uit de lokale cache. Bewaar de nieuwste release-image, images die een container nog gebruikt en lokaal benodigde rollback-images. Beperk de opruiming tot de projectcache. Laat containers, volumes, data, images van andere projecten en gepubliceerde images ongemoeid.
+3. Controleer daarna of de nieuwste image nog lokaal aanwezig is. Meld welke oudere images zijn verwijderd, hoeveel ruimte dat aantoonbaar heeft opgeleverd en welke oude images eventueel nog in gebruik zijn.
+
 ## Houd bronbestanden en modules klein
 
 Houd handgeschreven bronbestanden en zelfstandige scripts in de regel op maximaal **500 regels**. Geef een module een afgebakende verantwoordelijkheid. Een grotere module kan uit meerdere kleine bestanden bestaan als die samen één herkenbare verantwoordelijkheid vervullen.
