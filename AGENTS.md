@@ -17,4 +17,4 @@ Open vóór ontwerp, implementatie of review de toepasselijke richtlijnen. Gebru
 - [Documenteren](ontwerprichtlijnen/README-documenteren.md) voor naamgeving, korte codedocumentatie en het vastleggen van ontwerpbesluiten.
 - [Beveiliging](ontwerprichtlijnen/README-beveiliging.md) voor het toepassingsprofiel, de beveiligingscontrole en geheimen in Git.
 
-Gebruik de normale applicatieroute voor gegevenswijzigingen. Vraag vooraf expliciet akkoord voor een rechtstreekse databasewijziging, ook in Test. Controleer vóór een eventuele commit de selectie en het commitbericht op geheimen. Volg voor builds, installatie en publicatie de projectafspraken.
+Gebruik de normale applicatieroute voor gegevenswijzigingen. Voor [geïsoleerde lokale SQL-proeven](ontwerprichtlijnen/README-databaseontwerp.md#gegevens-wijzigen-via-de-applicatie) binnen de opdracht is geen apart akkoord nodig. Vraag voor overige rechtstreekse databasewijzigingen vooraf expliciet akkoord. Controleer vóór een eventuele commit de selectie en het commitbericht op geheimen. Volg voor builds, installatie en publicatie de projectafspraken.
